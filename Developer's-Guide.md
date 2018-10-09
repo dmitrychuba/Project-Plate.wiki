@@ -1,5 +1,3 @@
-# Developer's Guide
-
 Welcome! This guide contains instructions aimed to help you to write clean, consistent, and understandable code! Which is very important for product development
 
 #### General rules/notes: 
