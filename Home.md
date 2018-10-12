@@ -26,6 +26,7 @@ __Bootstrap rules/notes:__
 **Note:** you should not follow exactly PSD template's inconsistent padding but correct it and use consistent spacing of bootstrap across all pages 	
 	 
  - [SCSS](#scss)
+ 	- [Directory structure](#directory-structure)
  	- [Font](#font)
 	- [Custom Font](#custom-font)
  	- [Background](#background)
@@ -45,6 +46,33 @@ __Bootstrap rules/notes:__
 ---	 
 	
 ## SCSS
+
+### Directory structure
+`SASS` files are located at `./resources/styles/`:
+```
+[base]
+    _common.scss
+    _typography.scss
+    _variables.scss
+[components]
+    back-to-top.scss
+    bootstrap-custom.scss
+[helpers]
+    _functions.scss
+    _include-media.scss
+    _mixins.scss
+[layout]
+    _footer.scss
+    _header.scss
+    _primary-nav.scss
+[pages]
+    _home.scss
+    _index.scss
+    _page.scss
+    _post.scss
+    admin.scss
+    main.scss
+```
 
 ### _*Mixins:*_
 
