@@ -192,9 +192,9 @@ or
 
 ### Assets
 
-`asset_url( $asset = null, $echo = false )` - returns url to asset 
+`asset_url( $asset = null, $echo = false )` - outputs asset url asset 
 
-`the_asset( $asset = null )` - returns url to asset
+`the_asset( $asset = null )` - returns asset url
 
 **Examples:**
 
