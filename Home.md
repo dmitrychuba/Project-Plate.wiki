@@ -39,7 +39,7 @@ __Bootstrap rules/notes:__
 	- [Str slug/Str unslug](#str-slugstr-unslug)
 	- [Get Array](#get-array)
 	- [Truncate](#truncate)
-        - [Attributes array to string](#attrs_arr_to_str)
+	- [Attributes array to string](#attributes-array-to-string)
 	- [Template include functions](#template-include-functions)
 	- [Shortcodes](#shortcodes)
  	- [Access to classes `WP_Posts.php`,  `WP_Theme.php`](#access-to-classes)
