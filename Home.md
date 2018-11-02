@@ -236,18 +236,20 @@ get_array( get_field( 'hero_slides' ) ) //
 `truncate( $text, $chars = 25 )` - truncates text
 
 ### Attributes array to string
-`attrs_arr_to_str( array $attrs_array )` - converts array of attributes to `attribute1="value1" attribute2="value2" ...` string
+`attrs_arr_to_str( array $attrs_array )` - converts array of attributes to:
+`attribute1="value1" attribute2="value2" ...` string
 
 **Examples:**
 
 ```php
 $attrs = attrs_arr_to_str( [
-    'class' => 'container-fluid post-page',
     'id' => 'postPage',
+    'class' => 'container-fluid post-page',
     'data-value' => 'some-value'
 ] );
 
-echo $attrs; // Will output: class="container-fluid post-page" id="postPage" data-value="some-value"
+echo $attrs; 
+// Will output: id="postPage" class="container-fluid post-page" data-value="some-value"
 
 ```
 
