@@ -6,8 +6,8 @@ Welcome! This guide contains instructions aimed to help you to write clean, cons
  - Create re-usable components, elements instead of huge files containing all components
  - Use functions/mixins described below
  - Use __EXPLICIT__ names (understandable, readable, self describing) for variables, classes, id, function, etc... Do not be lazy typing full names as possible instead of ugly abbriviations
- 	* css: __ID__ - camelCase, __class__ - hyphenated-words
- 	* php: __function__ - camelCase for class methods, __variable__ and __helper functions__ - underscore_separators
+ 	* css: __ID__ - _camelCase_, __class__ - _hyphenated-words_
+ 	* php: __function__ - _camelCase_ for class methods, __variable__ and __helper functions__ - _underscore_separators_
  - Write code as simple as possible, use common sense	
  	
 #### Bootstrap
