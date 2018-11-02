@@ -7,7 +7,7 @@ Welcome! This guide contains instructions aimed to help you to write clean, cons
  - Use functions/mixins described below
  - Use __EXPLICIT__ names (understandable, readable, self describing) for variables, classes, id, function, etc... Do not be lazy typing full names as possible instead of ugly abbriviations
  	* css: __ID__ - camelCase, __class__ - hyphenated-words
- 	* php: __function__ - camelCase, __variable__ - underscore_separators
+ 	* php: __function__ - camelCase for class methods, __variable__ and helper functions - underscore_separators
  - Write code as simple as possible, use common sense	
  	
 #### Bootstrap
