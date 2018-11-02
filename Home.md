@@ -212,7 +212,7 @@ or
 **Examples:**
 
 ```php
-st_slug( 'My Title' ) // will return 'my-title'
+str_slug( 'My Title' ) // will return 'my-title'
 str_unslug( 'my-title' ) // will return 'My Title'
 ```
 
