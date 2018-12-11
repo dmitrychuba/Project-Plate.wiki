@@ -31,7 +31,7 @@ __Bootstrap rules/notes:__
 	- [Custom Font](#custom-font)
  	- [Background](#background)
  	- [Absolute cover](#absolute-cover)
-        - [FontAwesome 5 installation](#fontawesome-5-installation)
+ 	- [FontAwesome 5 installation instruction](#fontawesome-5-installation-instruction)
 
  	
  - [PHP](#php)
@@ -160,10 +160,11 @@ used as a shortcut for:
 
 **Advantages:** reduces amount of lines in favor of readability and reduces amount of text to type
 
-### FontAwesome 5 Installation
+### FontAwesome 5 installation instruction
 1. `npm i @fortawesome/fontawesome-free -S`
 2. to main.js - `require('@fortawesome/fontawesome-free/js/all');`
 3. to main.scss - `@import "~@fortawesome/fontawesome-free/scss/fontawesome";` (in Vendors section)
+
 use: `<i class="fas fa-plus"></i>`
 
 ---
