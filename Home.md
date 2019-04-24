@@ -326,5 +326,5 @@ component( 'pagination', [ 'foo' => 'bar' ] );
 ```php
 posts()->latest(); 
 
-menu()->menu( ... ); 
+theme()->menu( ... ); 
 ```
